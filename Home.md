@@ -24,8 +24,11 @@ Support for more mods is planned in the future.
 Everything here can change at any time
 ### 0.3.0
 - Fabric support
-- Port to 1.20.1 and maybe 1.21
-- Support for Brewing, (Furnace) Fuel, Composter, Item Info and maybe non item tags
+- Port to ~~1.20.1 and maybe~~ 1.21.1
+- Support for Brewing, (Furnace) Fuel, Composter, Item Info (Emi Only)~~and maybe non item tags~~
+### 0.3.1
+- Non item Tags
+- Better Jei support
 ### 1.0.0
 - Support for AE2, Immersive Engineering and Create
 ### 1.1.0
