@@ -9,6 +9,9 @@ Welcome to the CraftTweaker GUI wiki!
 - Stonecutting
 - Smithing
 - Tags (Only EMI and for items)
+- Brewing (Only EMI and Neoforge)
+- (Furnace) Fuel (Only EMI)
+- Composting (Only EMI)
 - Mekanism recipe types:
   - Nutritional liquifying, SPS, Fission Reactor and Boiler recipes can't be editited with CraftTweaker and are thus not supported.
   - Shaped recipes with Mekanism items as outputs automatically have Mekanism recipe support: Things like energy and chemicals inside input items are tranferred into the output item.
