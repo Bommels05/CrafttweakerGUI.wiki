@@ -14,7 +14,7 @@ Welcome to the CraftTweaker GUI wiki!
 - (Furnace) Fuel (Only EMI)
 - Composting (Only EMI)
 ### Modded
-- Alloy Forgery
+- Alloy Forgery (Also works with Sinytra Connector)
 - Farmers Delight Cooking & Cutting
 - Mekanism recipe types:
   - Nutritional liquifying, SPS, Fission Reactor and Boiler recipes can't be editited with CraftTweaker and are thus not supported.
